@@ -1,5 +1,8 @@
 # Kendi Yolun: Deneyimsel Bilgelik ve Karşılaştırmalı Felsefe Arşivi 🍃
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 > *"Gerçeği gösteren parmak, gerçeğin kendisi değildir." — Zen Atasözü*  
 > *"Bilgi aktarılabilir ama bilgelik aktarılamaz. Bilgelik bulunabilir, yaşanabilir, onunla harikalar yaratılabilir... ama söylenemez ve öğretilemez." — Hermann Hesse, Siddhartha*  
 > *"Bu benim yolum. Seninki nerede? Çünkü mutlak bir 'yol' diye bir şey yoktur!" — Friedrich Nietzsche, Böyle Buyurdu Zerdüşt*
